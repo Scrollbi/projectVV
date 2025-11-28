@@ -1,0 +1,117 @@
+﻿<Window x:Class="project2.Windows.ProductEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование товара" Height="450" Width="400"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Редактирование товара" 
+                   FontSize="20" FontWeight="Bold" 
+                   HorizontalAlignment="Center" 
+                   Margin="0,0,0,20"/>
+
+        <TextBlock Grid.Row="1" Text="Наименование:" 
+                   FontSize="14" FontWeight="SemiBold"
+                   Margin="0,0,0,5"/>
+        <TextBox Grid.Row="2" x:Name="txtName" 
+                 Height="35" 
+                 FontSize="14"
+                 Padding="10,0"
+                 Margin="0,0,0,15"
+                 BorderThickness="1"/>
+
+        <TextBlock Grid.Row="3" Text="Категория:" 
+                   FontSize="14" FontWeight="SemiBold"
+                   Margin="0,0,0,5"/>
+        <TextBox Grid.Row="4" x:Name="txtCategory" 
+                 Height="35" 
+                 FontSize="14"
+                 Padding="10,0"
+                 Margin="0,0,0,15"
+                 BorderThickness="1"/>
+
+        <TextBlock Grid.Row="5" Text="Производитель:" 
+                   FontSize="14" FontWeight="SemiBold"
+                   Margin="0,0,0,5"/>
+        <TextBox Grid.Row="6" x:Name="txtManufacturer" 
+                 Height="35" 
+                 FontSize="14"
+                 Padding="10,0"
+                 Margin="0,0,0,15"
+                 BorderThickness="1"/>
+
+        <Grid Grid.Row="7">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Orientation="Vertical" Margin="0,0,10,0">
+                <TextBlock Text="Цена:" 
+                           FontSize="14" FontWeight="SemiBold"
+                           Margin="0,0,0,5"/>
+                <TextBox x:Name="txtPrice" 
+                         Height="35" 
+                         FontSize="14"
+                         Padding="10,0"
+                         BorderThickness="1"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1" Orientation="Vertical" Margin="5,0,5,0">
+                <TextBlock Text="Скидка %:" 
+                           FontSize="14" FontWeight="SemiBold"
+                           Margin="0,0,0,5"/>
+                <TextBox x:Name="txtDiscount" 
+                         Height="35" 
+                         FontSize="14"
+                         Padding="10,0"
+                         BorderThickness="1"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="2" Orientation="Vertical" Margin="10,0,0,0">
+                <TextBlock Text="Количество:" 
+                           FontSize="14" FontWeight="SemiBold"
+                           Margin="0,0,0,5"/>
+                <TextBox x:Name="txtStockQuantity" 
+                         Height="35" 
+                         FontSize="14"
+                         Padding="10,0"
+                         BorderThickness="1"/>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="8" Orientation="Horizontal" 
+                    HorizontalAlignment="Center"
+                    Margin="0,20,0,0">
+            <Button x:Name="btnSave" Content="Сохранить" 
+                    Width="120" Height="35" 
+                    Margin="0,0,15,0" 
+                    Background="#27ae60"
+                    FontSize="14"
+                    FontWeight="SemiBold"
+                    Cursor="Hand"
+                    Click="btnSave_Click"/>
+            <Button x:Name="btnCancel" Content="Отмена" 
+                    Width="120" Height="35" 
+                    Background="#95a5a6"
+                    FontSize="14"
+                    FontWeight="SemiBold"
+                    Cursor="Hand"
+                    Click="btnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
